@@ -11,7 +11,7 @@ const Navbar = () => {
       <div className="container">
 
         <a className="navbar-brand logo-text" href="#">
-          Akanksha
+          Portfolio
         </a>
 
         <button
