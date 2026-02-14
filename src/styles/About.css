@@ -1,0 +1,271 @@
+.about-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+}
+
+.about-container {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* LEFT */
+.about-text {
+  max-width: 600px;
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #c77dff;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.about-text span {
+  color: #c77dff;
+  font-weight: 600;
+}
+
+/* INFO GRID */
+.about-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 25px 0;
+  font-size: 15px;
+}
+
+/* BUTTON */
+.about-btn {
+  padding: 12px 30px;
+  background: #9d4edd;
+  color: white;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 20px rgba(157, 78, 221, 0.6);
+}
+
+/* RIGHT CARD */
+.about-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  min-width: 320px;
+}
+
+.about-card h3 {
+  margin-bottom: 20px;
+  color: #c77dff;
+}
+
+.about-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-card li {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .section-title {
+    font-size: 34px;
+  }
+}
+
+
+.about-hobbies {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.about-hobbies li {
+  margin-bottom: 10px;
+}
+
+.quote {
+  margin-top: 40px;
+  text-align: center;
+  font-style: italic;
+  color: #b794f4;
+}
+
+
+.floating-card {
+  width: 100%;
+  max-width: 360px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.floating-card h3 {
+  color: #c084fc;
+  margin-bottom: 8px;
+}
+
+.floating-card p {
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+.about-right-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* WHAT I DO CARD */
+.about-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+}
+
+/* FLOATING CARD */
+.floating-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.floating-card h3 {
+  color: #c084fc;
+  margin-bottom: 10px;
+}
+/* ===============================
+TABLET
+================================ */
+@media (max-width: 992px) {
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .about-text {
+    max-width: 100%;
+  }
+
+  .about-right-wrapper {
+    width: 100%;
+    align-items: center;
+  }
+
+  .about-card,
+  .floating-card {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .section-title {
+    font-size: 34px;
+  }
+}
+
+/* ===============================
+LARGE MOBILE
+================================ */
+@media (max-width: 768px) {
+
+  .about-section {
+    padding: 80px 20px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .about-text p {
+    font-size: 15px;
+  }
+
+  .about-card {
+    padding: 25px;
+  }
+
+  .floating-card {
+    padding: 22px;
+  }
+
+  .about-card li {
+    font-size: 14px;
+  }
+
+  .floating-card p {
+    font-size: 14px;
+  }
+
+  .quote {
+    font-size: 14px;
+  }
+}
+
+/* ===============================
+SMALL MOBILE
+================================ */
+@media (max-width: 480px) {
+
+  .about-section {
+    padding: 70px 15px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .about-text p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .about-hobbies li {
+    font-size: 14px;
+  }
+
+  .about-card,
+  .floating-card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .about-card h3,
+  .floating-card h3 {
+    font-size: 18px;
+  }
+
+  .floating-card p {
+    font-size: 13.5px;
+  }
+
+  .quote {
+    margin-top: 25px;
+    font-size: 13.5px;
+  }
+}

@@ -1,0 +1,59 @@
+/* body{
+  background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#000000);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+} */
+body{
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  /* background: linear-gradient(135deg,#0f2027,#203a43,#2c5364); */
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
+}
+
+@keyframes gradientBG{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.glass{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.section{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.skill-box{
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 10px;
+  transition: .4s;
+}
+
+.skill-box:hover{
+  transform: translateY(-8px);
+}
+
+.project-card{
+  background: rgba(255,255,255,0.08);
+  border-radius: 15px;
+  padding: 20px;
+  transition: .4s;
+}
+
+.project-card:hover{
+  transform: scale(1.05);
+}
+
+@media(max-width:768px){
+  h1{font-size:32px;}
+}
